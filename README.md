@@ -2,7 +2,7 @@
 
 A MATLAB implementation of a Multi-Layer Perceptron (MLP) neural network using incremental backpropagation algorithm.
 
-## 📋 Overview
+## Overview
 
 This project implements a **2-3-1 neural network** with:
 - **2 input neurons** (x₁, x₂)
@@ -11,7 +11,7 @@ This project implements a **2-3-1 neural network** with:
 - **Sparse connections** from input to hidden layer
 - **Direct skip connections** from input to output layer
 
-## 🏗️ Network Architecture
+## Network Architecture
 
 ```
 Input Layer (2)  →  Hidden Layer (3)  →  Output Layer (1)
@@ -30,7 +30,7 @@ Input Layer (2)  →  Hidden Layer (3)  →  Output Layer (1)
   - Hidden to Output: w₇, w₈, w₉
   - Input to Output: w₂, w₅ (skip connections)
 
-## 🔑 Key Features
+## Key Features
 
 - **Incremental Learning**: Weight updates after each training example
 - **Sigmoid Activation**: Hidden layer uses sigmoid function σ(x) = 1/(1 + e⁻ˣ)
@@ -38,7 +38,7 @@ Input Layer (2)  →  Hidden Layer (3)  →  Output Layer (1)
 - **Detailed Logging**: Displays forward pass, backward pass, and weight updates for each iteration
 - **Learning Rate**: η = 0.2
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - MATLAB R2016b or later
@@ -47,7 +47,7 @@ Input Layer (2)  →  Hidden Layer (3)  →  Output Layer (1)
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/MLP_Implementation.git
+git clone https://github.com/fengjnw/MLP_Implementation.git
 cd MLP_Implementation
 ```
 
@@ -58,7 +58,7 @@ cd MLP_Implementation
 mlp_backpropagation
 ```
 
-## 📊 Output
+## Output
 
 The script will display for each training example:
 - **Initial weights** before training
@@ -66,7 +66,7 @@ The script will display for each training example:
 - **Backward pass**: Error gradients (betas) for all neurons
 - **Weight updates**: Delta values and updated weights
 
-## 🧮 Algorithm Details
+## Algorithm Details
 
 ### Forward Propagation
 1. Set input values to input neurons
@@ -82,23 +82,22 @@ The script will display for each training example:
 - Update rule: w_new = w_old + η × β × input
 - Only update weights with existing connections (masked approach)
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 MLP_Implementation/
 ├── mlp_backpropagation.m    # Main implementation script
 ├── README.md                # Project documentation
-├── LICENSE                  # License file
 └── .gitignore              # Git ignore rules
 ```
 
-## 📖 Training Data
+## Training Data
 
 The implementation uses XOR-like training examples:
 - Example 1: [0, 1] → 1
 - Example 2: [1, 0] → 1
 
-## 🎓 Educational Purpose
+## Educational Purpose
 
 This implementation is designed for educational purposes to demonstrate:
 - Neural network forward and backward propagation
@@ -107,23 +106,23 @@ This implementation is designed for educational purposes to demonstrate:
 - Sparse connectivity patterns
 - Skip connections in neural networks
 
-## 📝 License
+## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
 
-## 👤 Author
+## Author
 
-**Jinwei Feng**
+**Jinwei Feng** - [GitHub](https://github.com/fengjnw)
 
-## 🤝 Contributing
+## Contributing
 
 Contributions, issues, and feature requests are welcome!
 
-## ⭐ Show Your Support
+## Show Your Support
 
-Give a ⭐️ if this project helped you understand backpropagation!
+Give a star if this project helped you understand backpropagation!
 
-## 📚 References
+## References
 
-- Rumelhart, D. E., Hinton, G. E., & Williams, R. J. (1986). Learning representations by back-propagating errors. Nature, 323(6088), 533-536.
+- Haykin, Simon. Neural Networks. A Comprehensive Foundation, Second Edition, Prentice-Hall, Inc., New Jersey, 1999.
 - Neural Networks and Deep Learning course materials
